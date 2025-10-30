@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diatom Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Diatom Image Gallery</h1>
+        <p class="subtitle">Exploring the microscopic beauty of diatoms</p>
+    </header>
+
+    <main>
+        <section class="gallery">
+            <div class="gallery-item">
+                <div class="image-placeholder">
+                    <p>Diatom Image 1</p>
+                    <span class="placeholder-text">Add your diatom image here</span>
+                </div>
+                <div class="image-info">
+                    <h3>Navicula species</h3>
+                    <p>A pennate diatom with bilateral symmetry</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="image-placeholder">
+                    <p>Diatom Image 2</p>
+                    <span class="placeholder-text">Add your diatom image here</span>
+                </div>
+                <div class="image-info">
+                    <h3>Cyclotella species</h3>
+                    <p>A centric diatom with radial symmetry</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="image-placeholder">
+                    <p>Diatom Image 3</p>
+                    <span class="placeholder-text">Add your diatom image here</span>
+                </div>
+                <div class="image-info">
+                    <h3>Pinnularia species</h3>
+                    <p>Large pennate diatom found in freshwater</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="image-placeholder">
+                    <p>Diatom Image 4</p>
+                    <span class="placeholder-text">Add your diatom image here</span>
+                </div>
+                <div class="image-info">
+                    <h3>Asterionella formosa</h3>
+                    <p>Star-shaped colonial diatom</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="image-placeholder">
+                    <p>Diatom Image 5</p>
+                    <span class="placeholder-text">Add your diatom image here</span>
+                </div>
+                <div class="image-info">
+                    <h3>Fragilaria species</h3>
+                    <p>Ribbon-forming pennate diatom</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="image-placeholder">
+                    <p>Diatom Image 6</p>
+                    <span class="placeholder-text">Add your diatom image here</span>
+                </div>
+                <div class="image-info">
+                    <h3>Thalassiosira species</h3>
+                    <p>Marine centric diatom</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>About Diatoms</h2>
+            <p>
+                Diatoms are a major group of microalgae found in the oceans, waterways, and soils of the world.
+                They are characterized by their unique silica cell walls (called frustules) which show intricate
+                patterns and symmetry. Diatoms are responsible for approximately 20% of the world's oxygen production.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Diatom Gallery. Images are placeholders - replace with actual diatom photographs.</p>
+    </footer>
+
+    <script>
+        // Optional: Add click to enlarge functionality
+        document.querySelectorAll('.image-placeholder').forEach(item => {
+            item.addEventListener('click', function() {
+                this.classList.toggle('enlarged');
+            });
+        });
+    </script>
+</body>
+</html>
